@@ -33,27 +33,37 @@
 
 # 第4章 ディープラーニングフレームワーク
 - 本書のリポジトリ https://github.com/TadaoYamaoka/ShogiAIBook2
+## 4.3.	Google Colab
 - Google Colab https://colab.research.google.com/
+## 4.4.	PyTorchの基本
 - PyTorchドキュメント https://pytorch.org/docs/stable/index.html
 - PyTorch Lightning https://www.pytorchlightning.ai/
 
 # 第5章 Pythonで将棋AIを創る
 - 本書のリポジトリ https://github.com/TadaoYamaoka/ShogiAIBook2
+## 5.1.	将棋ライブラリcshogi
 - cshogi https://github.com/TadaoYamaoka/cshogi
 - cshogiのソースhttps://github.com/TadaoYamaoka/cshogi/blob/master/cshogi/_cshogi.pyx
 - CSA標準棋譜ファイル形式 http://www2.computer-shogi.org/protocol/record_v22.html
+## 5.2.	ソースコードとモジュールインストール
 - 本章で実装する将棋AIのソースコード https://github.com/TadaoYamaoka/python-dlshogi2
+## 5.5.	モデルの学習
 - コンピュータ将棋対局場 http://wdoor.c.u-tokyo.ac.jp/shogi/
 - 2018年以降のデータ http://wdoor.c.u-tokyo.ac.jp/shogi/x/
 - 7-Zip https://sevenzip.osdn.jp/
 
 # 第6章 対局プログラムの実装
+- ノートブック https://github.com/TadaoYamaoka/ShogiAIBook2
+## 6.1.	GUIソフト
 - 将棋所 http://shogidokoro.starfree.jp/
+## 6.2.	USIプロトコル
 - USIプロトコルとは http://shogidokoro.starfree.jp/usi.html
 - ShogiGUI http://shogigui.siganus.com/
+## 6.8.	Colabで対局
 - dlshogi https://github.com/TadaoYamaoka/DeepLearningShogi
 - ONNX https://onnx.ai/
 - ONNX Runtime https://github.com/microsoft/onnxruntime
+## 6.9.	PCで対局
 - CUDAに対応したGPU https://developer.nvidia.com/cuda-gpus
 - Anacondaのホームページ https://www.anaconda.com/
 - 「archive」のリンク https://repo.anaconda.com/archive/
@@ -62,6 +72,7 @@
 # 第7章 GCT電竜を超える強い将棋AIを創る
 - dlshogiのソース https://github.com/TadaoYamaoka/DeepLearningShogi
 - 本書のリポジトリ https://github.com/TadaoYamaoka/ShogiAIBook2
+## 7.1.	GCT電竜
 - コンピュータ将棋協会 http://www2.computer-shogi.org/
 - AI電竜戦プロジェクト https://denryu-sen.jp/npo/index.html
 - 電竜戦ブログ http://denryu-sen.sblo.jp/article/188155537.html
@@ -82,6 +93,7 @@
 - 第31回世界コンピュータ将棋選手権dlshogiアピール文書 https://www.apply.computer-shogi.org/wcsc31/appeal/dlshogi_with_GCT/dlshogi_with_GCT_appeal_wcsc31.pdf
 - 「GCT電竜」とdlshogi(NVIDIA GPU非搭載PC対応版)の公開 https://tadaoyamaoka.hatenablog.com/entry/2020/11/25/223328
 - GCTの学習に使用したデータセットとノートブックを公開します https://tadaoyamaoka.hatenablog.com/entry/2020/11/26/203912
+## 7.2. dlshogiライブラリ
 - dlshogiライブラリ https://github.com/TadaoYamaoka/DeepLearningShogi
 - GitHubのReleaseページ https://github.com/TadaoYamaoka/DeepLearningShogi/releases
 - NVIDIA TensorRT https://developer.nvidia.com/tensorrt
@@ -90,11 +102,13 @@
 - Automatic Mixed Precision (AMP) https://developer.nvidia.com/automatic-mixed-precision
 - コンピュータ囲碁のRayとRn https://github.com/zakki/Ray
 - Leela Chess Zero https://github.com/LeelaChessZero/lc0
+## 7.3. dlshogiライブラリを使用したモデルの学習
 - 水匠3改 https://drive.google.com/drive/folders/19Al69YMkJ_cXSBhtn8df9yfxhn8QFCYo
 - やねうら王のソースを修正(hcpe3形式で棋譜を出力) https://github.com/TadaoYamaoka/YaneuraOu/tree/feature/hcpe3
 - rclone https://rclone.org/
 - 出力される警告について【参考】https://stackoverflow.com/questions/9077457/how-to-trace-tcmalloc-large-alloc
 - 出力される警告について【参考】https://discuss.pytorch.org/t/what-to-do-for-non-finite-warning-in-clip-grad-norm/127700
+## 7.4.	対局
 - TensorRTのページ https://developer.nvidia.com/tensorrt
 - TensorRT 7.2.3 Installation Guide https://docs.nvidia.com/deeplearning/tensorrt/archives/tensorrt-723/install-guide/index.html
 - NVIDIAのサイトのCUDA GPUs https://developer.nvidia.com/cuda-gpus
@@ -117,7 +131,9 @@
 - コンピュータ将棋連続対局場所 (floodgate) http://wdoor.c.u-tokyo.ac.jp/shogi/floodgate.html
 
 # 第8章 さらに強くするために
+## 8.3.	探索パラメータの最適化
 - Optuna https://optuna.org/
+## 8.4.	棋力計測
 - Ordo https://github.com/michiguel/Ordo
 
 # 第9章	参考文献
