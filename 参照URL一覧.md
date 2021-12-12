@@ -109,5 +109,13 @@
 - 水匠4改(210826).zip https://drive.google.com/file/d/1uDezE_TBIT1m0Zxz0vJbB0pdCzpT-D6U/view
 - やねうら王のGitHub https://github.com/yaneurao/YaneuraOu
 - コンピュータ将棋対局場 http://wdoor.c.u-tokyo.ac.jp/shogi/
+- コンピュータ将棋連続対局場所 (floodgate) http://wdoor.c.u-tokyo.ac.jp/shogi/floodgate.html
 
+# 第8章 さらに強くするために
+- Optuna https://optuna.org/
+- Ordo https://github.com/michiguel/Ordo
 
+# 第9章	参考文献
+- ［10］Facial landmark detection by semi-supervised deep learning https://doi.org/10.1016/j.neucom.2018.01.080
+- ［11］Deep Residual Learning for Image Recognition https://doi.org/10.1109/CVPR.2016.90
+- ［12］Time Management for Monte-Carlo Tree Search Applied to the Game of Go https://doi.org/10.1109/TAAI.2010.78
