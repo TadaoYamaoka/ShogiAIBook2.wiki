@@ -9,3 +9,4 @@
 [正誤表](https://github.com/TadaoYamaoka/ShogiAIBook2/wiki/%E6%AD%A3%E8%AA%A4%E8%A1%A8)
 
 ## 参照URL一覧
+[参照URL一覧](https://github.com/TadaoYamaoka/ShogiAIBook2/wiki/%E5%8F%82%E7%85%A7URL%E4%B8%80%E8%A6%A7)
